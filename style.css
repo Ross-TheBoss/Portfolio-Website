@@ -1,0 +1,58 @@
+:root {
+    --backdrop: rgb(255, 244, 229);
+    --accent: rgb(191, 226, 191);
+}
+
+header, main, footer {
+    padding-left: calc(clamp(1em, calc((100% - 1280px) / 2), 20em));
+    padding-right: calc(clamp(1em, calc((100% - 1280px) / 2), 20em));
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background-color: var(--backdrop);
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+header, footer {
+    background-color: var(--accent);
+}
+
+.navbar {
+    margin: 0;
+    padding: 0;
+    width: fit-content;
+
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: 4fr 1fr 1fr 1fr 1fr;
+    column-gap: 1em;
+}
+
+.navbar li {
+    text-align: center;
+    margin: 1em 0;
+}
+
+.navbar li a {
+    color: initial;
+    text-decoration: none;
+}
+
+.navbar li a:hover {
+    text-decoration: underline;
+}
+
+.navbar-title a {
+    font-size: larger;
+    font-weight: bolder;
+}
+
+footer {
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
