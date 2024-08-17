@@ -22,6 +22,11 @@ header, footer {
     background-color: var(--accent);
 }
 
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
 .navbar {
     margin: 0;
     padding: 0;
@@ -29,7 +34,7 @@ header, footer {
 
     list-style-type: none;
     display: grid;
-    grid-template-columns: 4fr 1fr 1fr 1fr 1fr;
+    grid-template-columns: 4fr 1fr 1fr;
     column-gap: 1em;
 }
 
@@ -52,7 +57,47 @@ header, footer {
     font-weight: bolder;
 }
 
+.socials {
+    list-style-type: none;
+    margin-left: 1em;
+    padding: 0.3em 1em;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    column-gap: 1.5em;
+    border-radius: 0.5em;
+
+    background-color: rgb(12, 150, 0);
+}
+
 footer {
     padding-top: 1em;
     padding-bottom: 1em;
+}
+
+.icon {
+    width: 1.5em;
+    height: 1.5em;
+
+    vertical-align: -0.125em;
+    fill: white;
+}
+
+.linkedin-icon {
+    fill: white;
+    transition: fill 0.5s;
+}
+
+.linkedin-icon:hover {
+    fill: rgb(10, 102, 194);
+}
+
+.github-icon {
+    fill: white;
+    transition: fill 0.5s;
+}
+
+.github-icon:hover {
+    fill: rgb(52, 43, 79);
 }
