@@ -1,9 +1,18 @@
 :root {
     --backdrop: rgb(255, 244, 229);
+    --backdrop-transparent: rgb(255 244 229 / 50%);
     --accent: rgb(191, 226, 191);
+
+    --shadow: rgb(12, 150, 0);
+    --shadow-lighter: hsl(115, 100%, 49%);
+
+    --github-purple: rgb(52, 43, 79);
+    --linkedin-blue: rgb(10, 102, 194);
+
+    --github-purple-lighter: hsl(255, 30%, 44%);
 }
 
-header, main, footer {
+header, .container, footer {
     padding-left: calc(clamp(1em, calc((100% - 1280px) / 2), 20em));
     padding-right: calc(clamp(1em, calc((100% - 1280px) / 2), 20em));
 }
@@ -68,13 +77,18 @@ nav {
     column-gap: 1.5em;
     border-radius: 0.5em;
 
-    background-color: rgb(12, 150, 0);
+    background-color: var(--shadow);
 }
 
 footer {
     padding-top: 1em;
     padding-bottom: 1em;
 }
+
+section {
+    padding: 2em 0;
+}
+/* Icons */
 
 .icon {
     width: 1.5em;
@@ -90,7 +104,7 @@ footer {
 }
 
 .linkedin-icon:hover {
-    fill: rgb(10, 102, 194);
+    fill: var(--linkedin-blue);
 }
 
 .github-icon {
@@ -99,5 +113,135 @@ footer {
 }
 
 .github-icon:hover {
-    fill: rgb(52, 43, 79);
+    fill: var(--github-purple);
+}
+
+/* Buttons */
+
+.button-group {
+    display: flex;
+    gap: 2em;
+}
+
+/* Call to action */
+.cta {
+    text-decoration: none;
+}
+
+.cta-button {
+    display: block;
+    text-align: center;
+    margin: 2em auto;
+    padding: 1em 6em;
+    border-radius: 1em;
+
+    font-size: large;
+    font-weight: bold;
+
+    color: white;
+    background-color: var(--shadow);
+    border: 0.25em solid var(--shadow);
+}
+
+.cta-button:active {
+    color: black;
+    background-color: var(--shadow-lighter);
+}
+
+.cta-small-button {
+    display: block;
+    text-align: center;
+    margin: 2em auto;
+    padding: 0.5em 2em;
+    border-radius: 1em;
+
+    font-size: large;
+    font-weight: bold;
+
+    color: white;
+
+    background-color: var(--shadow);
+    border: 0.25em solid var(--shadow);
+}
+
+.cta-small-button:active {
+    color: black;
+    background-color: var(--shadow-lighter);
+}
+
+.cta-small-button:hover {
+    color: var(--shadow-lighter);
+}
+
+.cta-small-button svg {
+    fill: white;
+    margin: 0 0.5em;
+    vertical-align: -0.375em;
+}
+
+.cta-small-button:active svg {
+    fill: black;
+}
+
+.cta-small-button:hover svg {
+    fill: var(--shadow-lighter);
+}
+
+/* View on github */
+
+.cta-github-button {
+    background-color: var(--github-purple);
+    border: 0.25em solid var(--github-purple);
+}
+
+.cta-github-button:active {
+    color: black;
+    background-color: var(--github-purple-lighter);
+}
+
+.cta-github-button:hover {
+    color: var(--github-purple-lighter);
+}
+
+.cta-github-button:hover svg {
+    fill: var(--github-purple-lighter);
+}
+
+/* Index.html */
+.banner {
+    color: white;
+    max-width: 100%;
+    height: 56.25vw;
+    background-size: contain;
+    overflow: hidden;
+}
+
+.center {
+    display: flex;
+    height: 100%;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner .center h1 {
+    width: 6em;
+    margin: 0;
+    padding: 1em 0;
+    background-color: var(--backdrop-transparent);
+    border-radius: 50%;
+}
+
+/* projects.html */
+
+.project {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 5em;
+    align-items: center;
+}
+
+.project-description h3 {
+    text-align: center;
 }

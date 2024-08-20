@@ -4,8 +4,53 @@ title: "Home"
 permalink: /
 ---
 
-<h1>Ross<br>The<br>Boss</h1>
+<style>
+  .banner {
+    background-image: url("{{ '/assets/images/banner-hd.svg' | relative_url }}");
+  }
 
-Modder
-Pianist
-Pythonista
+  @media screen and (min-width: 1281px) {
+    .banner {
+      background-image: url("{{ '/assets/images/banner-full-hd.svg' | relative_url }}");
+    }
+  }
+
+  @media screen and (min-width: 1921px) {
+    .banner {
+      background-image: url("{{ '/assets/images/banner-2k.svg' | relative_url }}");
+    }
+  }
+
+  @media screen and (min-width: 2881px) {
+    .banner {
+      background-image: url("{{ '/assets/images/banner-4k.svg' | relative_url }}");
+    }
+  }
+</style>
+
+<div class="container banner">
+  <div class="center">
+    <h1>Ross<br>The<br>Boss</h1>
+
+    <p>
+      Pianist &bull; Modder &bull; Pythonista
+    </p>
+  </div>
+</div>
+
+
+<div class="container">
+  <section>
+    <h1>About Me</h1>
+    <p>Hi, I'm Ross Watts, a Software Engineering student who loves to tinker with technology, and also plays the piano on the side.</p>
+  
+    <p>
+      I'm most familar with the Python programming language and have applied this knowledge to the development of some arcade games.
+      However, I have dabbled in many other programming languages: C, C++, C#, Java, Javascript and Rust, 
+      whenever the need has arose or I've taken an interest in the different approaches that these languages take.
+    </p>
+  </section>
+
+
+  <a class="cta" href="/projects"><button class="cta-button">Check out my work!</button></a>
+</div>
