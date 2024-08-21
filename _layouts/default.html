@@ -16,8 +16,8 @@
         <nav>
             <ul class="navbar">
                 <li class="navbar-title"><a href="/">RossTheBoss</a></li>
-                <li><a href="/">Home</a></li>
-                <li><a href="/projects">Projects</a></li>
+                <li class="{% if page.title == 'Home' %}active-page{% endif %}"><a href="/">Home</a></li>
+                <li class="{% if page.title == 'Projects' %}active-page{% endif %}"><a href="/projects">Projects</a></li>
             </ul>
             <ul class="socials">
                 <li>
@@ -39,10 +39,14 @@
         </nav>
     </header>
     <main>
+        <div class="fade-top"></div>
         {{content}}
+        <div class="fade-bottom"></div>
     </main>
     <footer>
-        <p>&copy; 2024 Ross Watts. All rights reserved.</p>
+        <div class="container">
+            <p>&copy; 2024 Ross Watts. All rights reserved.</p>
+        </div>
     </footer>
 
     <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>

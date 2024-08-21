@@ -13,7 +13,7 @@
     --github-purple-lighter: hsl(255, 30%, 44%);
 }
 
-header, .container, footer {
+header, .container {
     padding-left: calc(clamp(1em, calc((100% - 1280px) / 2), 20em));
     padding-right: calc(clamp(1em, calc((100% - 1280px) / 2), 20em));
 }
@@ -32,6 +32,8 @@ header, footer {
     background-color: var(--accent);
 }
 
+
+/* Navigation */
 nav {
     display: flex;
     justify-content: space-between;
@@ -45,21 +47,38 @@ nav {
     list-style-type: none;
     display: grid;
     grid-template-columns: 4fr 1fr 1fr;
-    column-gap: 1em;
+    column-gap: 0.5em;
 }
 
-.navbar li {
+.navbar li:not(.navbar-title) {
     text-align: center;
-    margin: 1em 0;
+    margin: 1.5em 0 0 0;
+    padding: 0.5em;
+
+    color: white;
+
+    background-color: var(--shadow);
+    border-radius: 0.5em 0.5em 0 0;
+
+    transition: margin 0.3s;
+}
+
+.navbar li.active-page {
+    margin: 1.2em 0 0em 0;
 }
 
 .navbar li a {
-    color: initial;
+    color: inherit;
     text-decoration: none;
+    font-weight: bold;
 }
 
 .navbar li a:hover {
     text-decoration: underline;
+}
+
+.navbar-title {
+    margin: 0.75em 0;
 }
 
 .navbar-title a {
@@ -81,6 +100,28 @@ nav {
     background-color: var(--shadow);
 }
 
+/* Shadows */
+
+.fade-top {
+    position: absolute;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 4em;
+    z-index: 1;
+    background: linear-gradient(rgb(0 0 0 / 40%), rgb(0 0 0 / 0%));
+}
+
+.fade-bottom {
+    width: 100%;
+    height: 4em;
+    margin-top: -4em;
+    margin-bottom: 0;
+    z-index: 1;
+    background: linear-gradient(rgb(0 0 0 / 0%), rgb(0 0 0 / 40%));
+ 
+}
+
 footer {
     padding-top: 1em;
     padding-bottom: 1em;
@@ -89,6 +130,7 @@ footer {
 section {
     padding: 2em 0;
 }
+
 /* Icons */
 
 .icon {
@@ -97,7 +139,11 @@ section {
 
     vertical-align: -0.125em;
     fill: white;
-    transition: fill 0.5s;
+    transition: fill 0.5s, transform 0.5s;
+}
+
+.icon:active {
+    transform: scale(1.5);
 }
 
 .linkedin-icon:hover {
@@ -117,6 +163,7 @@ section {
 .button-group {
     display: flex;
     gap: 2em;
+    align-items: center;
 }
 
 /* Call to action */
@@ -129,7 +176,7 @@ section {
     text-align: center;
     margin: 2em auto;
     padding: 0.5em 6em;
-    border-radius: 1em;
+    border-radius: 2em;
 
     cursor: pointer;
 
@@ -137,6 +184,7 @@ section {
     font-weight: bold;
 
     color: white;
+    transition: color 0.5s, padding 0.5s, border-radius 0.5s, margin 0.5s;
     background-color: var(--shadow);
     border: 0.25em solid var(--shadow);
 }
@@ -144,10 +192,14 @@ section {
 .cta-button:active {
     color: black;
     background-color: var(--shadow-lighter);
+    margin: 1.5em auto;
+    padding: 1em 4em;
+    border-radius: 2em;
 }
 
 .cta-button:hover {
     color: var(--shadow-lighter);
+    border-color: var(--shadow-lighter);
 }
 
 .cta-small-button {
@@ -163,7 +215,7 @@ section {
     font-weight: bold;
 
     color: white;
-    transition: color 0.5s;
+    transition: color 0.5s, padding 0.5s, border-radius 0.5s, margin 0.5s;
     background-color: var(--shadow);
     border: 0.25em solid var(--shadow);
 }
@@ -171,10 +223,14 @@ section {
 .cta-small-button:active {
     color: black;
     background-color: var(--shadow-lighter);
+    margin: 1.5em auto;
+    padding: 1em 1em;
+    border-radius: 2em;
 }
 
 .cta-small-button:hover {
     color: var(--shadow-lighter);
+    border-color: var(--shadow-lighter);
 }
 
 .cta-small-button svg {
@@ -205,6 +261,7 @@ section {
 
 .cta-github-button:hover {
     color: var(--github-purple-lighter);
+    border-color: var(--github-purple-lighter);
 }
 
 .cta-github-button:hover svg {
