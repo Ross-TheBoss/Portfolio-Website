@@ -36,6 +36,7 @@ header, footer {
 /* Navigation */
 nav {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
 }
 
@@ -46,7 +47,7 @@ nav {
 
     list-style-type: none;
     display: grid;
-    grid-template-columns: 4fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
     column-gap: 0.5em;
 }
 
@@ -78,10 +79,14 @@ nav {
 }
 
 .navbar-title {
+    min-width: 100%;
     margin: 0.75em 0;
+    text-align: center;
 }
 
 .navbar-title a {
+    color: inherit;
+    text-decoration: none;
     font-size: larger;
     font-weight: bolder;
 }
@@ -298,11 +303,24 @@ section {
 
 .project {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-column-gap: 5em;
+    grid-template-columns: auto;
+    grid-column-gap: calc(clamp(1em, calc((100% - 768px)), 5em));;
     align-items: center;
 }
 
 .project-description h3 {
     text-align: center;
+}
+
+
+/* Breakpoints */
+@media screen and (min-width: 768px) {
+    .navbar-title {
+        min-width: auto;
+        text-align: left;
+    }
+
+    .project {
+        grid-template-columns: 1fr 1fr;
+    }
 }
