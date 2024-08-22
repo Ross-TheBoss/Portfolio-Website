@@ -1,0 +1,20 @@
+{
+  "name": "ross-theboss.github.io",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:css": "npx postcss assets/css/unprefixed-style.css --use autoprefixer cssnano -o assets/css/style.css --no-map",
+    "build": "npm run build:css && bundle exec jekyll build",
+    "serve": "npm run build:css && bundle exec jekyll serve",
+    "clean": "bundle exec jekyll clean"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss-cli": "^11.0.0"
+  }
+}
