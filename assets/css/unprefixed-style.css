@@ -91,6 +91,10 @@ nav {
     font-weight: bolder;
 }
 
+.navbar-title a:hover {
+    text-decoration: underline;
+}
+
 .socials {
     list-style-type: none;
     margin-left: 1em;
@@ -165,27 +169,20 @@ section {
 
 /* Buttons */
 
-.button-group {
-    display: flex;
-    gap: 2em;
-    align-items: center;
-}
-
 /* Call to action */
-.cta {
-    text-decoration: none;
-}
-
 .cta-button {
+    width: fit-content;
+    text-decoration: none;
+
     display: block;
     text-align: center;
     margin: 2em auto;
-    padding: 0.5em 6em;
+    padding: 1.5em 6em;
     border-radius: 2em;
 
     cursor: pointer;
 
-    font-size: large;
+    font-size: larger;
     font-weight: bold;
 
     color: white;
@@ -198,7 +195,7 @@ section {
     color: black;
     background-color: var(--shadow-lighter);
     margin: 1.5em auto;
-    padding: 1em 4em;
+    padding: 2em 4em;
     border-radius: 2em;
 }
 
@@ -208,6 +205,9 @@ section {
 }
 
 .cta-small-button {
+    width: fit-content;
+    text-decoration: none;
+
     display: block;
     text-align: center;
     margin: 2em auto;
@@ -273,6 +273,19 @@ section {
     fill: var(--github-purple-lighter);
 }
 
+/* Button Group */
+
+.button-group {
+    display: flex;
+    gap: 2em;
+    align-items: center;
+}
+
+.button-group .cta-small-button, .button-group .cta-button {
+    margin-left: 0;
+    margin-right: 0;
+}
+
 /* Index.html */
 .banner {
     color: white;
@@ -284,7 +297,7 @@ section {
 
 .center {
     display: flex;
-    height: 100%;
+    height: calc(clamp(80%, calc(50% + (229.5px - 1%)), 100%));;
     text-align: center;
     flex-direction: column;
     align-items: center;
@@ -299,6 +312,10 @@ section {
     border-radius: 50%;
 }
 
+.banner .center p {
+    margin-bottom: 0;
+}
+
 /* projects.html */
 
 .project {
@@ -310,6 +327,10 @@ section {
 
 .project-description h3 {
     text-align: center;
+}
+
+video {
+    width: 100%;
 }
 
 

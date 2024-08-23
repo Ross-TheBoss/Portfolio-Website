@@ -6,24 +6,24 @@ permalink: /
 
 <style>
   .banner {
-    background-image: url("{{ '/assets/images/banner-hd.svg' | relative_url }}");
+    background-image: url("{{ '/assets/images/banner-4k.svg' | relative_url }}");
   }
 
-  @media screen and (min-width: 1281px) {
-    .banner {
-      background-image: url("{{ '/assets/images/banner-full-hd.svg' | relative_url }}");
-    }
-  }
-
-  @media screen and (min-width: 1921px) {
+  @media screen and (max-width: 2880px) {
     .banner {
       background-image: url("{{ '/assets/images/banner-2k.svg' | relative_url }}");
     }
   }
 
-  @media screen and (min-width: 2881px) {
+  @media screen and (max-width: 1920px) {
     .banner {
-      background-image: url("{{ '/assets/images/banner-4k.svg' | relative_url }}");
+      background-image: url("{{ '/assets/images/banner-full-hd.svg' | relative_url }}");
+    }
+  }
+
+  @media screen and (max-width: 1280px) {
+    .banner {
+      background-image: url("{{ '/assets/images/banner-hd.svg' | relative_url }}");
     }
   }
 </style>
@@ -43,7 +43,7 @@ permalink: /
 
 <div class="container">
   <section>
-    <h1>About Me</h1>
+    <h2>About Me</h2>
     <p>Hi, I'm Ross Watts, a Software Engineering student who loves to tinker with technology, and also plays the piano on the side.</p>
   
     <p>
@@ -54,5 +54,5 @@ permalink: /
   </section>
 
 
-  <a class="cta" href="/projects"><button class="cta-button"><h3>Check out my work!</h3></button></a>
+  <a class="cta-button" href="/projects">Check out my work!</a>
 </div>
