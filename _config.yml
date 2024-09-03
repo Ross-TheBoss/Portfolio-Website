@@ -22,7 +22,7 @@ title: RossTheBoss
 description: >- # this means to ignore newlines until "baseurl:"
   Hi, I'm Ross Watts, a Software Engineering student who loves to tinker with technology, and also plays piano on the side.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://ross-theboss.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://rosswatts.co.uk" # the base hostname & protocol for your site, e.g. http://example.com
 
 social:
   name: Ross Watts
@@ -30,9 +30,12 @@ social:
     - https://www.linkedin.com/in/ross-the-boss/
     - https://github.com/Ross-TheBoss
 
+timezone: Europe/London
+
 # Build settings
 plugins:
 - jekyll-feed
+- jekyll-sitemap
 
 # Exclude from processing.
 # The following items will not be processed, by default.
