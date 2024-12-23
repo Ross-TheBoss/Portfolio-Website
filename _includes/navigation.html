@@ -1,9 +1,11 @@
-<nav>
-    <div class="navbar-title"><a href="/">RossTheBoss</a></div>
-    <ul class="navbar">
-        <li class="{% if page.title == 'Home' %}active-page{% endif %}"><a href="/">Home</a></li>
-        <li class="{% if page.title == 'Projects' %}active-page{% endif %}"><a href="/projects">Projects</a></li>
-    </ul>
+<nav>   
+    <div class="navbar-and-title">
+        <div class="navbar-title"><a href="/">RossTheBoss</a></div>
+        <ul class="navbar">
+            <li class="{% if page.title == 'Home' %}active-page{% endif %}"><a href="/">Home</a></li>
+            <li class="{% if page.title == 'Projects' %}active-page{% endif %}"><a href="/projects">Projects</a></li>
+        </ul>
+    </div>
     <ul class="socials">
         <li>
             <a href="mailto:ross.n.watts@gmail.com" aria-label="Email link">
@@ -34,3 +36,5 @@
         </li>
     </ul>
 </nav>
+
+<div style="height: 0.5em; background-color: rgb(12, 150, 0);"></div>
