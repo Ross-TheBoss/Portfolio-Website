@@ -51,6 +51,13 @@ title: "Projects"
       <p>
         A 2D platformer game with minimalistic graphics focused on speedrunning. 
       </p>
+      <p>
+        This was one of my first large software projects. 
+        
+        Starting off with a basic game from the book <i>Learning Python with Raspberry Pi (Chapter 5)</i><sup><a href="#citation-1">[1]</a></sup>, 
+        I added custom collision detection, menus, a timer, map loading and sound effects to create a 
+        more fully-fledged experience. 
+      </p>
       <div class="button-group">
         <a class="cta-small-button" href="/projects/red-blob-green-blob/">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="icon">
@@ -73,18 +80,74 @@ title: "Projects"
     </div>
   </section>
 
-  <!-- Work in progress...
-
-  <h1>Modding</h1>
-
-
   <h2>Bloons TD 6</h2>
+  <section class="project">
+    <div class="project-visual">
+      <img src="{{'/assets/images/bloonarius-mastery-mode.webp' | relative_url }}" 
+           alt="Round 99 on Alternate Bloons Rounds with Mastery Mode enabled spawns a Tier 3 Bloonarius."
+           style="width: 100%; ">
+    </div>
+    <div class="project-description">
+      <h3>Bloonarius Mastery Mode</h3>
 
-  <h3>Impoppable Plus</h3>
+      <p>
+        A mod for Bloons TD 6 which brings back the classic Bloons TD 5 mastery mode with a twist! All BADs are now upgraded into Bloonarius.
+      </p>
 
-  <h3>Bloonarius Mastery Mode</h3>
+      <p>
+        Starting with Timotheee's <i>Mastery Mode v2 mod</i><sup><a href="#citation-2">[2]</a></sup>, I felt it would be interesting to upgrade BADs into an even bigger BLIMP. 
+        As the first boss bloon added to BTD6 with few extra gimmicks, Bloonarius seemed to be a natural choice but
+        some tweaking was required to ensure the Bloonarius would actually be harder to pop than a regular BAD.   
+      </p>
 
-  -->
+      <p>
+        In later updates, I implemented more custom functionality to allow Bloonarius Mastery Mode to more closely match Mastery Mode on BTD5.
+        Having a Mastery Mode toggle, allows for some interesting combinations such as Alternate Bloons Rounds + Bloonarius Mastery Mode.
+      </p>
+
+      <a class="cta-small-button cta-github-button" href="https://github.com/Ross-TheBoss/bloonarius-mastery-mode">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 512" class="icon">
+          <!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+          <title>White Github Icon</title>
+          <path d="M186.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1zM480 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2zm-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3zm-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1z"/>
+        </svg>
+        <span>View on Github</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="project">
+    <div class="project-visual">
+      <img src="{{'/assets/images/impoppable-plus-gamemodes.webp' | relative_url }}" 
+           alt="The new gamemodes added in the impoppable difficulty: Support [Monkeys] Only, Double Speed and Mastery Mode."
+           style="width: 100%; ">
+    </div>
+    <div class="project-description">
+      <h3>Impoppable Plus</h3>
+
+      <p>
+        A mod which makes impoppable its own difficulty, complete with 3 new gamemodes.
+      </p>
+
+      <p>
+        With this mod, I integrated Mastery Mode more naturally into BTD6. The largest part of creating this mod involved manipulating the menus, rather than
+        creating the gamemodes themselves, which had been made easy to implement via BTD Mod Helper. 
+      </p>
+
+      <p>
+        The mastery mode in this mod doesn't involve Bloonarius, instead it spawns 5 Fortified BADs on the last round, similar to round 85 in BTD5.
+      </p>
+
+      <a class="cta-small-button cta-github-button" href="https://github.com/Ross-TheBoss/ImpoppablePlus">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 512" class="icon">
+          <!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+          <title>White Github Icon</title>
+          <path d="M186.1 328.7c0 20.9-10.9 55.1-36.7 55.1s-36.7-34.2-36.7-55.1 10.9-55.1 36.7-55.1 36.7 34.2 36.7 55.1zM480 278.2c0 31.9-3.2 65.7-17.5 95-37.9 76.6-142.1 74.8-216.7 74.8-75.8 0-186.2 2.7-225.6-74.8-14.6-29-20.2-63.1-20.2-95 0-41.9 13.9-81.5 41.5-113.6-5.2-15.8-7.7-32.4-7.7-48.8 0-21.5 4.9-32.3 14.6-51.8 45.3 0 74.3 9 108.8 36 29-6.9 58.8-10 88.7-10 27 0 54.2 2.9 80.4 9.2 34-26.7 63-35.2 107.8-35.2 9.8 19.5 14.6 30.3 14.6 51.8 0 16.4-2.6 32.7-7.7 48.2 27.5 32.4 39 72.3 39 114.2zm-64.3 50.5c0-43.9-26.7-82.6-73.5-82.6-18.9 0-37 3.4-56 6-14.9 2.3-29.8 3.2-45.1 3.2-15.2 0-30.1-.9-45.1-3.2-18.7-2.6-37-6-56-6-46.8 0-73.5 38.7-73.5 82.6 0 87.8 80.4 101.3 150.4 101.3h48.2c70.3 0 150.6-13.4 150.6-101.3zm-82.6-55.1c-25.8 0-36.7 34.2-36.7 55.1s10.9 55.1 36.7 55.1 36.7-34.2 36.7-55.1-10.9-55.1-36.7-55.1z"/>
+        </svg>
+        <span>View on Github</span>
+      </a>
+    </div>
+  </section>
 
   <h2>Competitions</h2>
   <h3>LeicesterCS & IBM CIC Hackathon</h3>
@@ -111,4 +174,14 @@ title: "Projects"
       <span>View on Github</span>
     </a>
   </div>
+
+  <h2>References</h2>
+  <ul style="list-style-type: none;">
+    <li id="citation-1">
+      [1] B. Everard and A. Bradbury, “Chapter 5: Creating Games,” in Learning Python with Raspberry Pi, New Jersey: John Wiley and Sons, 2014.
+    </li>
+    <li id="citation-2">
+      [2] Timotheeee, “btd6_mods/mastery_mode_v2 at master · Timotheeee/btd6_mods,” GitHub, 2020. https://github.com/Timotheeee/btd6_mods/tree/master/mastery_mode_v2 (accessed Dec. 28, 2024).
+    </li>
+  </ul>
 </div>
